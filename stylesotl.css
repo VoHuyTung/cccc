@@ -1,0 +1,69 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://scontent.fhan14-3.fna.fbcdn.net/v/t39.30808-6/481058174_1202348951899537_7805721034756871075_n.jpg?...) no-repeat center center fixed;
+  background-size: cover;
+  color: #003366; /* Xanh đậm cho text */
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  transition: background 0.5s ease-in-out;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.85); /* Trắng mờ */
+  padding: 40px;
+  margin: 100px auto;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+  color: #003366; /* Text bên trong container */
+}
+
+input {
+  padding: 12px;
+  font-size: 16px;
+  width: 80%;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #3399ff;
+  outline: none;
+  color: #003366;
+}
+
+input::placeholder {
+  color: #666;
+}
+
+button {
+  padding: 12px 25px;
+  background: #3399ff;
+  color: white;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+.note {
+  font-size: 14px;
+  margin-top: 20px;
+  color: #004080;
+}
+
+.fade-in {
+  animation: fadeIn 1s ease-in forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
